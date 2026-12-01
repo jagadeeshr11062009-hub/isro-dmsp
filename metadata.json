@@ -1,0 +1,6 @@
+{
+  "name": "ISRO DMSP Disaster Assessment Engine",
+  "description": "Multi-agent disaster assessment and emergency response workbench aligned with ISRO's Disaster Management Support Programme (DMSP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
